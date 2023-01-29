@@ -28,7 +28,7 @@ If your developing in a team, you may update your VCS, change branches or tags. 
 As your developing, you may want to simulate an uninstall by removing all hooks and then installing hooks.  You can use the "Uninstall hooks" and "Reinstall" hooks commands to do this.  Reinstall will attempt to remove all hooks first prior to attempting to install again.  This is an attempt to find hooks that may be corrupted and remove them.  If your system is out of sync with hooks, use the hook tools to remove all relevant hooks.
 
 
-## Danger of using the require-dir command
+# Danger of using the require-dir command
 The logic to find the files to sync is done by looking at your <install> for rqeuire-file/dir commands.  It is valid in SMF to use something like
 ```
 <require-dir name="mymodsources/*" destination="$sourcedir" />
